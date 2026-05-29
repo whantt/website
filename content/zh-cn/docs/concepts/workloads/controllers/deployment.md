@@ -6,9 +6,9 @@ api_metadata:
 feature:
   title: 自动化上线和回滚
   description: >-
-    Kubernetes 会分步骤地将针对应用或其配置的更改上线，
-    同时监视应用程序运行状况以确保你不会同时终止所有实例。
-    如果出现问题，Kubernetes 会为你回滚所作更改。你应该充分利用不断成长的部署方案生态系统。
+    Kubernetes 会逐步推出对应用或其配置的更改，同时监视应用健康状况，
+    以确保不会同时终止所有实例。如果出现问题，Kubernetes 会自动为你回滚更改。
+    充分利用日益增长的部署解决方案生态系统吧。
 description: >-
   Deployment 用于管理运行一个应用负载的一组 Pod，通常适用于不保持状态的负载。
 content_type: concept
